@@ -1,0 +1,11 @@
+{
+  "quantity": 10,
+  "cmPerPiece": 145,
+  "wastePercent": 10,
+  "centsPerMetre": 800,
+  "stonesPerPiece": 125,
+  "packSize": 144,
+  "packCents": 550,
+  "laborCents": 1800,
+  "marginPercent": 30
+}
